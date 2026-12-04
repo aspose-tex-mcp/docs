@@ -5,8 +5,8 @@ linktitle: LaTeX mathematical symbols
 title: 9. Symbols in math formulas
 weight: 90
 url: /java/latex-math-symbols/
-keywords: ams-latex, amsmath, amsfonts, amssymb, latex math sybol classes, stmaryrd package, st mary road font
-description: Comprehensive dictionary of LaTeX math symbols. Learn how to programmatically render Greek letters, binary operators, relations, and delimiters using commands of standard TeX(LaTeX) and the amssymb package. 
+keywords: ams-latex, amsmath, amsfonts, amssymb, latex math sybol classes, stmaryrd package, st mary road font, tex math symbols, latex symbols list
+description: Comprehensive dictionary of LaTeX mathematical symbols. Learn how to programmatically render Greek letters, binary operators, relations, and delimiters using commands of standard TeX(LaTeX) and the amssymb package. 
 lastmod: "2026-05-29"
 ---
 

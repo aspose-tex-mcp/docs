@@ -5,8 +5,8 @@ linktitle: LaTeX mathematische symbole
 title: 9. Symbole in mathematischen Formeln
 weight: 90
 url: /java/latex-math-symbols/
-keywords: ams-latex, amsmath, amsfonts, amssymb, Latex-Mathe-Symbolklassen, Stmaryrd-Paket, St. Mary Road-Schriftart
-description: Umfassendes Wörterbuch der LaTeX-Mathematiksymbole. Lernen Sie, wie Sie griechische Buchstaben, binäre Operatoren, Relationen und Trennzeichen mithilfe von Befehlen des Standard-TeX (LaTeX) und des Pakets amssymb programmgesteuert darstellen.
+keywords: ams-latex, amsmath, amsfonts, amssymb, Latex-Mathe-Symbolklassen, Stmaryrd-Paket, St. Mary Road-Schriftart, mathematische symbole latex, latex mengen symbole, entspricht symbol latex
+description: Umfassendes Wörterbuch der LaTeX symbole. Lernen Sie, wie Sie griechische Buchstaben, binäre Operatoren, Relationen und Trennzeichen mithilfe von Befehlen des Standard-TeX (LaTeX) und des Pakets amssymb programmgesteuert darstellen.
 lastmod: "2026-05-29"
 ---
 

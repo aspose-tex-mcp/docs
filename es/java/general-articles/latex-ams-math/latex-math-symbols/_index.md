@@ -1,12 +1,12 @@
 ﻿---
 translation: true
 template: /templates/_template-java.md
-linktitle: Simbolo en LaTeX.
+linktitle: Simbolos en LaTeX
 title: 9. Símbolos Matemáticos LaTeX
 weight: 90
 url: /java/latex-math-symbols/
-keywords: comandos latex simbolos matematicos, renderizar letras griegas latex, lista de operadores matematicos latex, como poner infinitos y raices en latex, clases de símbolos matemáticos de LaTeX, paquete stmaryrd, fuente st mary road, simbolos en latex
-description: Diccionario completo de comandos LaTeX para símbolos matemáticos en Java. Aprenda a renderizar letras griegas, operadores, relaciones y flechas con alta fidelidad.
+keywords: comandos latex simbolos matematicos, renderizar letras griegas latex, lista de operadores matematicos latex, como poner infinitos y raices en latex, clases de símbolos matemáticos de LaTeX, paquete stmaryrd, fuente st mary road, simbolos matematicos latex
+description: Diccionario completo de comandos matemáticos simbolos de LaTeX. Aprenda a renderizar letras griegas, operadores, relaciones y flechas con alta fidelidad.
 lastmod: "2026-05-28"
 ---
 

@@ -1,11 +1,11 @@
 ﻿---
 translation: true
 template: /templates/_template-java.md
-linktitle: Subíndice y subíndice en LaTeX
-title: 2. Subíndice y subíndice en LaTeX
+linktitle: Superindice y subíndice LaTeX
+title: 2. Superindice y subíndice en LaTeX
 weight: 20
 url: /java/latex-math-subscripts-superscripts/
-keywords: LaTeX, fórmulas matemáticas de LaTeX, matemáticas de LaTeX, subíndices matemáticos de LaTeX, superíndices matemáticos de LaTeX
+keywords: LaTeX, fórmulas matemáticas de LaTeX, matemáticas de LaTeX, subíndices matemáticos de LaTeX, superíndices matemáticos de LaTeX, exponente en latex
 description: Este artículo analiza cómo crear fórmulas matemáticas que contengan subíndices y superíndices con TeX y LaTeX.
 lastmod: "2024-10-30"
 ---

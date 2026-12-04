@@ -6,7 +6,7 @@ title: 10. Apéndice. Símbolos y comandos matemáticos
 weight: 100
 url: /java/latex-math-symbols-commands/
 keywords: LaTeX, fórmulas matemáticas de LaTeX, matemáticas de LaTeX, símbolos matemáticos de LaTeX, letras griegas de LaTeX, operadores grandes de LaTeX, relaciones matemáticas de LaTeX, operaciones binarias de LaTeX, flechas matemáticas de LaTeX
-description: Este artículo analiza símbolos y comandos matemáticos de LaTeX y su significado. Aprenda a insertar operadores, letras griegas, etc. dentro de LaTeX.
+description: Este artículo analiza y comandos y LaTeX matemáticos símbolos su significado. Aprenda a insertar operadores, letras griegas, etc. dentro de LaTeX.
 lastmod: "2024-10-30"
 ---
 

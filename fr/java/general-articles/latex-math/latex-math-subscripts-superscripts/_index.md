@@ -1,11 +1,11 @@
 ﻿---
 translation: true
 template: /templates/_template-java.md
-linktitle: Indice et indice
-title: 2. Indices et Exposants en LaTeX
+linktitle: Index et indice
+title: 2. Index et indice en LaTeX
 weight: 20
 url: /java/latex-math-subscripts-superscripts/
-keywords: formater indice exposant latex, formules mathématiques au latex, mathématiques au latex, indices mathématiques au latex, exposants mathématiques au latex, syntaxe mathématique latex
+keywords: formater indice exposant latex, formules mathématiques au latex, mathématiques au latex, indices mathématiques au latex, exposants mathématiques au latex, syntaxe mathématique latex, exposant latex
 description: Guide technique sur la gestion des indices (_) et exposants (^) en LaTeX. Apprenez à formater et rendre des formules mathématiques complexes sans TeX Live.
 lastmod: "2026-05-28"
 ---

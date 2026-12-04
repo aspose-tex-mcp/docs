@@ -1,12 +1,12 @@
 ﻿---
 translation: true
 template: /templates/_template-java.md
-linktitle: Symbole en LaTeX 
+linktitle: Symbole LaTeX 
 title: 9. Symboles dans les formules mathématiques
 weight: 90
 url: /java/latex-math-symbols/
 keywords: ams-latex, amsmath, amsfonts, amssymb, cours de symboles mathématiques en latex, paquet stmaryrd, police st mary road, symbole latex, symboles latex
-description: Dictionnaire complet des symboles mathématiques LaTeX. Apprenez à afficher par programmation les lettres grecques, les opérateurs binaires, les relations et les délimiteurs à l'aide des commandes standard de TeX (LaTeX) et du package amssymb.
+description: Dictionnaire complet des mathématiques symboles en LaTeX. Apprenez à afficher par programmation les lettres grecques, les opérateurs binaires, les relations et les délimiteurs à l'aide des commandes standard de TeX (LaTeX) et du package amssymb.
 lastmod: "2026-05-29"
 ---
 

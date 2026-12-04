@@ -5,7 +5,7 @@ linktitle: AMS's LaTeX packages
 title: Building maths with AMS's LaTeX packages 
 weight: 40
 url: /java/what-is-ams-latex/
-keywords: ams-latex, ams latex, latex math, latex formula, latex ams, latex equation, latex math expression
+keywords: ams-latex, ams latex, latex math, latex formula, latex ams, latex equation, latex math expression, math in latex
 description: This article sheds some light on what AMS-LATEX is and briefly explains when to use the packages provided by AMS.
 lastmod: "2026-11-23"
 ---
