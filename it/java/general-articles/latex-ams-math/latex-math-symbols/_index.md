@@ -1,12 +1,12 @@
 ---
 translation: true
 template: /templates/_template-java.md
-linktitle: Simboli matematici in LaTeX
+linktitle: Simboli matematica LaTeX
 title: 9. Simboli nelle formule di matematica
 weight: 90
 url: /java/latex-math-symbols/
-keywords: ams-latex, amsmath, amsfonts, amssymb, classi di simboli matematici LaTeX, pacchetto stmaryrd, font St Mary Road
-description: Dizionario completo dei simboli matematici LaTeX. Impara a rappresentare programmaticamente lettere greche, operatori binari, relazioni e delimitatori utilizzando i comandi di TeX standard (LaTeX) e del pacchetto amssymb.
+keywords: ams-latex, amsmath, amsfonts, amssymb, classi di simboli matematici LaTeX, pacchetto stmaryrd, font St Mary Road, lettere greche latex, tabella simboli matematici
+description: Dizionario completo dei simboli LaTeX. Impara a rappresentare programmaticamente lettere greche, operatori binari, relazioni e delimitatori utilizzando i comandi di TeX standard (LaTeX) e del pacchetto amssymb.
 lastmod: "2026-05-29"
 ---
 

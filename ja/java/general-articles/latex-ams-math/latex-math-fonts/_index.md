@@ -1,8 +1,8 @@
 ﻿---
 translation: true
 template: /templates/_template-java.md
-linktitle: LaTeX 数式フォント
-title: 8. 数式フォント
+linktitle: LaTeX 数式 フォント
+title: 8. LaTeX math フォント
 weight: 80
 url: /java/latex-math-fonts/
 keywords: ams-latex、amsmath、amsfonts、amssymb、LaTeX 数式フォント、LaTeX 数式アルファベット、LaTeX bm パッケージ、LaTeX フォント、LaTeX 数式フォント

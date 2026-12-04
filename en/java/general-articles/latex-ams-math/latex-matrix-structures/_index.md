@@ -5,7 +5,7 @@ linktitle: Matrix and similar environments
 title: 3. Matrix and similar environments
 weight: 30
 url: /java/latex-ams-matrix/
-keywords: ams-latex, amsmath, amscd, latex matrix, latex cases, latex delarray, latex commutative diagrams
+keywords: ams-latex, amsmath, amscd, latex matrix, latex cases, latex delarray, latex commutative diagrams, latex aligned, align equations latex, latex flalign, eqnarray latex, alignat latex
 description: This article provides a brief introduction into typesetting LaTeX matrix-like structures using AMS-LATEX packages.
 lastmod: "2024-09-20"
 ---

@@ -2,10 +2,10 @@
 translation: true
 template: /templates/_template-java.md
 linktitle: LaTeX document classes
-title: LaTeX document classes 
+title: Documentclass LaTeX
 weight: 20
 url: /java/latex-document-classes/
-keywords: latex article class, latex documentclass, latex document template, latex article, latex book, latex slides, latex report, latex letter, documentclass in latex
+keywords: latex article class, latex documentclass, latex document template, latex article, latex book, latex slides, latex report, latex letter, documentclass in latex, a4paper latex, latex article class, latex report class
 description: This article is a concise digest of the LaTeX document classes and their options. It also provides some examples.
 lastmod: "2024-09-20"
 ---

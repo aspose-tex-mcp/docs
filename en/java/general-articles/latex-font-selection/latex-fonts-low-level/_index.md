@@ -5,7 +5,7 @@ linktitle: Low-level interface
 title: 5. The low-level interface
 weight: 50
 url: /java/latex-fonts-low-level/
-keywords: latex, latex fonts, latex font substitution, latex font families, latex font series, latex font shapes
+keywords: latex, latex fonts, latex font substitution, latex font families, latex font series, latex font shapes, font size latex
 description: This article covers the LaTeX low-level font interface that is mostly used in command definitions.
 lastmod: "2024-09-20"
 ---

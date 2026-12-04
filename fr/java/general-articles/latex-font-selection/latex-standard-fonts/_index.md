@@ -1,11 +1,11 @@
 ﻿---
 translation: true
 template: /templates/_template-java.md
-linktitle: Polices LaTeX standard
+linktitle: Police LaTeX standard
 title: 4. Polices LaTeX standards
 weight: 40
 url: /java/latex-standard-fonts/
-keywords: latex, polices latex, polices standard latex, encodage des polices latex, tracefnt, nfssfont.tex
+keywords: latex, polices latex, polices standard latex, encodage des polices latex, tracefnt, nfssfont.tex, police d écriture latex
 description: Cet article est une brève introduction aux polices de texte standard distribuées avec LaTeX.
 lastmod: "2024-09-27"
 ---

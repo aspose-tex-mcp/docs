@@ -1,11 +1,11 @@
 ﻿---
 translation: true
 template: /templates/_template-java.md
-linktitle: LaTeX 数学記号
-title: 9. 数式における記号
+linktitle: LaTeX 記号
+title: 9. LaTeX 数学 記号
 weight: 90
 url: /java/latex-math-symbols/
-keywords: ams-latex、amsmath、amsfonts、amssymb、LaTeX 数学記号クラス、stmaryrd パッケージ、st mary road フォント
+keywords: ams-latex、amsmath、amsfonts、amssymb、LaTeX 数学記号クラス、stmaryrd パッケージ、st mary road フォント, tex 数学 記号
 description: LaTeXの数式記号を網羅した辞書です。標準TeX（LaTeX）のコマンドとamssymbパッケージを使用して、ギリシャ文字、二項演算子、関係式、区切り文字をプログラムでレンダリングする方法を学びましょう。
 lastmod: "2026-05-29"
 ---

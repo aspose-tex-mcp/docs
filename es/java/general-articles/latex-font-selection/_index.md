@@ -5,7 +5,7 @@ linktitle: Esquema de selección de fuentes
 title: Esquema de selección de fuentes LaTeX
 weight: 60
 url: /java/latex-font-selection/
-keywords: LaTeX, fuentes de LaTeX, selección de fuentes de LaTeX, nfss
+keywords: LaTeX, fuentes de LaTeX, selección de fuentes de LaTeX, nfss, tamaño de letra en latex
 description: Este artículo describe el uso de fuentes LaTeX en el procesamiento de documentos y menciona las métricas de las fuentes TeX y las formas de los caracteres.
 lastmod: "2026-11-23"
 ---

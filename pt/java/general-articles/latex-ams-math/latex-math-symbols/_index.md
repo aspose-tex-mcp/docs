@@ -5,8 +5,8 @@ linktitle: Símbolos matemáticos de LaTeX
 title: 9. Símbolos nas fórmulas matemáticas
 weight: 90
 url: /java/latex-math-symbols/
-keywords: AMS-LATEX, AMSMATH, AMSFONTS, AMSSyMB, Classes de Sybol Matemática de Latex, pacote StMaryrd, Fonte St Mary Road
-description: Dicionário completo de símbolos matemáticos LaTeX. Aprenda a renderizar programaticamente letras gregas, operadores binários, relações e delimitadores utilizando comandos do TeX padrão (LaTeX) e do pacote amssymb.
+keywords: AMS-LATEX, AMSMATH, AMSFONTS, AMSSyMB, Classes de Sybol Matemática de Latex, pacote StMaryrd, Fonte St Mary Road, setas latex, simbolo pertence latex, pertence latex
+description: Dicionário completo de símbolos LaTeX. Aprenda a renderizar programaticamente letras gregas, operadores binários, relações e delimitadores utilizando comandos do TeX padrão (LaTeX) e do pacote amssymb.
 lastmod: "2026-05-29"
 ---
 

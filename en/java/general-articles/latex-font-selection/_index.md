@@ -5,7 +5,7 @@ linktitle: Font selection scheme
 title: LaTeX font selection scheme 
 weight: 60
 url: /java/latex-font-selection/
-keywords: latex, latex fonts, latex font selection, nfss
+keywords: latex, latex fonts, latex font selection, nfss, font size latex
 description: This article briefly describes the use of LaTeX fonts in processing documents. It also mentions TeX font metrics and character shapes.
 lastmod: "2026-11-23"
 ---
